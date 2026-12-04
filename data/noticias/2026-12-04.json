@@ -1,0 +1,705 @@
+{
+ "recolhido": "2026-12-04T02:00:03+00:00",
+ "artigos": [
+  {
+   "t": "GTA 6 Is Cheaper Than It Looks: News Article",
+   "s": "Independent Institute",
+   "u": "https://www.independent.org",
+   "d": "2026-12-03T21:08:15+00:00",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTFhPa05sYV82Skp3YnFabTItNGpxQ2FXRk5pSXI1QmZKYTVYYnMzNm9vQ3Fjb2FsWmlmelVOcVVRWWdpcUR6bU5fNXlvaDhoT0k2Z0x0YXlvUUVWempHYzN4YzlaWV9KYlRveUFYZmx0QlNJX0dIb0ZBcDBoRVJ1SA?oc=5"
+  },
+  {
+   "t": "Take The Train In GTA VI",
+   "s": "Aftermath",
+   "u": "https://aftermath.site",
+   "d": "2026-12-03T21:45:45+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zbzNoUEZJUl9yaENjOHBlOExnbUl5RW1WS3BvZFpyeW40eF9xTjJXaTFWbnloc3lmYkY0ZC1vaURTSGdQd19hTXlyTm9PSW9nVFJuQWFtNm9yRmtu?oc=5"
+  },
+  {
+   "t": "GTA VI release sparks excitement, fulfillment, controversy",
+   "s": "The Setonian",
+   "u": "https://www.thesetonian.com",
+   "d": "2026-12-03T19:30:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU2hhVUZrSjJVRDI0Z0tTRkdYTlZRcjVwMDlGaWpfYVZDS1ZGWVptT1BCdDNVMVZQVjZBZnhxWmJjN0V0bzBEQV9Fb0VFTVMyblR3ZFhibjFOTDRBb0NTeUptWXNWUFN5a05HXzVxQjZIVGhVQkEyUTlHRFlDeVY2OFhQeGR6OTQ4VGNSQWg3SW9JbjZYRnlPS3h3cE1YZ244UEE?oc=5"
+  },
+  {
+   "t": "GTA VI putting some consoles to the test, Charlotte repair shop says",
+   "s": "WCNC",
+   "u": "https://www.wcnc.com",
+   "d": "2026-12-04T01:06:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWVdHblFRaEhYTVp4blhzZ2g1dXlSVFd5cFBERlRZUTEzclVReWxzYmZVYlhTSm9WS2FRQ1pQVm9Da0w1TWY3WkxVcEEzMnhxRmZ3Y01XTDh0U3hPb0hJRm5iZ1pBNkRoOUc5emctN1laOGRYaTM2NGdGLUJSdWs1MFJDaVZvYkxnaFhJOEk0MXZ3NmpkbXpZOHgycDIyUl9sMm4yckxPSXpJbHYzQnlhSU1Nbm1acW96bzFueTlQVDdET1pnS1p1UEZvbVY3bWFUNjhzR2VyZWFMb1BkVXJhbmtR?oc=5"
+  },
+  {
+   "t": "Your neighbor was in GTA VI",
+   "s": "Santa Monica Daily Press",
+   "u": "https://www.smdp.com",
+   "d": "2026-12-03T22:02:29+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGMTZxYVJOSFl4NG15VHpBQWNJVlo1VHQwUERjNldwMEFRZGlGd0pDZHBIQnVnUEVJT3UwdnJaN2N6RndIcGRBSVRCbXFROHhudFlkeW9jZjFRbE9mMWc?oc=5"
+  },
+  {
+   "t": "The hardest choices that shaped ‘GTA VI,’ explained by its creators",
+   "s": "The Washington Post",
+   "u": "https://www.washingtonpost.com",
+   "d": "2026-12-03T19:00:01+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcGRuUW5mRXdWNUY5RUV5OG5KUGU5THd3d3B1NkdTZWVZR2w0Wi0xOWpza25FbnU4YU9NeERLUzdOa19teUhpS0ZoVEVPV2tXWmY2U0ROYUNLMjEzZDRINDFsQTdxYmJTQV9pOHFsT01Mc2tyalcyR2JFNy14dVFzcXZaSld0VVRCMjN5aVBmVGdDREJIQTVzTlM5d2FEWWpaX3B5OHB0bHRWblNVeDUweVlQRS1adzZqb1pBcFBwUlFSdw?oc=5"
+  },
+  {
+   "t": "GTA VI draws praise for graphics, cinematic gameplay",
+   "s": "The Columbia Chronicle",
+   "u": "https://columbiachronicle.com",
+   "d": "2026-12-03T19:07:49+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTWpTYVBJUWdlaXFLVkJYYjNXc3dtcUpjWm1XWFl3ODVSZ01leWMxcDNEbWduVXN2WVZNdUN5Nng4aW5ocFhoLUplTTVMZXhwdVZlSnlBRHh4b2tlVnl2dE1sUjBsLVl4ZmQ2V3ZNZU11a3U1Q19LYVJqMjMxZ0pBOGVNdmZLWk9jRllJWkpGN05rMTlkSGc4amhMTQ?oc=5"
+  },
+  {
+   "t": "Justice Drop Two More GTA VI Songs",
+   "s": "Pitchfork",
+   "u": "https://pitchfork.com",
+   "d": "2026-12-03T15:57:03+00:00",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QcHNqMUk2MTk3RDREX29DLVVEUHR5LWY5QTNicDZtX2N0Skg5VWY2cExFcVdxa0xCVndLOHdHdFJyeU1aSUE3WnlKMGdPaXM0OTNlSU85MTVFbkZ6Ti1QSkIwRlF1YWdPeUppQVc2d2g?oc=5"
+  },
+  {
+   "t": "The Biggest GTA 6 Merch Drops We've Found So Far in 2026",
+   "s": "IGN",
+   "u": "https://www.ign.com",
+   "d": "2026-12-04T00:17:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhMW9wc3RDX3BBSmlHWENmM2Izam1rQUo5U1VRTUhMV19tSU11Z09OZm0wdlFOVjZ5eGhNNUJ3aGZjdnFLYjBLdG1aZ19LZUswNHNXV2V4b2t2MnB3ZHBuZ1RyZzBSR1JVUEtMeUNCWFhiZw?oc=5"
+  },
+  {
+   "t": "The GTA VI Infinite Money Glitch is real – but likely not for long",
+   "s": "ZDNET",
+   "u": "https://www.zdnet.com",
+   "d": "2026-12-03T21:02:21+00:00",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HdHNvQkJaMkNYeGVaWV9rcExIZnpMLU1VUGNpaFNobnZUV3lyZjI1T0t5QmpiS08yM0tSVXl2YVd3cFQ5SV9obUNvdV9tVFI0bkdXOFJrdFlremJGWkt3QXBpVm5WVFhHSnVpWU9mQ3dNdC1lN0E?oc=5"
+  },
+  {
+   "t": "Justice Share Two ‘GTA VI’ Instrumentals Ahead of Score’s Release",
+   "s": "Rolling Stone",
+   "u": "https://www.rollingstone.com",
+   "d": "2026-12-03T16:18:26+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcmtJaGk5cUZwcWZKc1BRd3Ywd08tNVpqeS1DWl91QjhHd0JKX0otN1VrbllHR3ZrQ2wwVHdiNjFubjk5dk9hUWtKWUpraWJqdFQ4bmZmZ0gyU1F0TzEyZ1g4TDlwbG56b29pbF9LaFhDMDd2VkRQbS1IU0ZDQjQ0bkFiMnZiLV9hWmNIMFlsQ0hkX2lhV1ZtSWJmYmlPa2IwbW1mSnBmWlRXX28?oc=5"
+  },
+  {
+   "t": "Suspects Invoke ‘Grand Theft Auto’ as GTA VI Tops an Estimated $4.7 Billion in First-Week Sales",
+   "s": "GV Wire",
+   "u": "https://gvwire.com",
+   "d": "2026-12-03T18:21:31+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOR3hZV0tmblNlTmMtbm5oTExZTXpKc0RIeTM4XzJWWnBwN3hTTVEwRW9fNE0zTDYzZWpoUmtVRy1RWUdZd0RNdzhnTF9fM1paWTZZcWZ3Mkhsbng4SlFxb01OSGtYYzRtLUNyQ1lqZ0FvUDJJQ2tOQWpSQUVKTFJGMUJZSG5LcU56OFBTanFHUGxLNEZlejR4eVduXzVCbDJ6YjhqTFdVNDUyN1VnVC1UR1Q4bGlBMkNLX1hONGxFZ1M?oc=5"
+  },
+  {
+   "t": "GTA 6 Lead Says The Game’s Love Story Is ‘The Most Subversive Thing We Could Do’",
+   "s": "Kotaku",
+   "u": "https://kotaku.com",
+   "d": "2026-12-03T21:45:46+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdEYtNW8tNmplOURhVW1ZN1RBT0pIV29JSVRJOE5teDlPdm5GVkVDbnBmSlJHVWJ2TmZnellEV19EZEdPWjdodi1ucXB1RVVwQWZZRVpFak9na3YzYjNjS3lheVoxSkRMcDdGSHZ0MmlVYTc0VGdkYWhyTkw5aG1hVDByRHQxWHhoS0c2aFIyNnRnZzlVdHMyM1B6Y21ranA0NGZ5bm5UeVNSaE0?oc=5"
+  },
+  {
+   "t": "GTA 6 hid the prologue's biggest secret in plain sight ahead of launch and now we feel stupid",
+   "s": "GAMINGbible",
+   "u": "https://www.gamingbible.com",
+   "d": "2026-12-03T20:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZWs2MUxjSWNwd0I4TFllSHZWSnZiMUVYbnMybjRTN2Z1QjZLcGc4amhhekR4QXVnR0J2VVp2RHZoV3UxMXBjMjd1OHBNNmVNS1ZfaTVvMmQxV3phbW56ZDJvWHp5UDlaRWxmd0lMYXQxbE9YUjRGNEhmVk1oYUZSdXFHNjZKWjk1TEhia3VwSG50MGc3LTJzT0RKZTlfM29fYW9mSERjWjZvRk5Eemt3czNPMGRiNUtwOU5zUklR?oc=5"
+  },
+  {
+   "t": "Rockstar made GTA 6. The players are making GTA 7",
+   "s": "Adafruit",
+   "u": "https://blog.adafruit.com",
+   "d": "2026-12-04T01:02:32+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaGVXNVlZSjNmMmRFaF90VXBTNEwyY3U5Y2xkNXphbTZURFJLZDY3R3RzU0VVX0pOZks5MUYyWW9od0NZWmp5aEQzQzdTeHU0ZjhXN0JZRHpzVTNBNE45cGxhNTgxa1NjQU92ZjFjd0V3NmpnMy1Yak9RU2ZscUJReFFfWTRaMVUyU2drM09wQQ?oc=5"
+  },
+  {
+   "t": "In Its First 11 Days, ‘GTA 6’ Cut ‘Call Of Duty’ And ‘Cyberpunk’ PlayStation Players In Half, And It Could Get Worse",
+   "s": "Yahoo Finance Singapore",
+   "u": "https://sg.finance.yahoo.com",
+   "d": "2026-12-03T22:16:22+00:00",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XUldIeFZoWkI1QnlmY2dfS3NGTkJ5Zkl5SFRWM1NmZ3hSM0xFWmhQaDVweld5T05VcTNPWVM0OE1xRWJhdG1CS01QbDRBVVdaUlBneXZHMm9SRzhkUkxjNm1MNnA2a0xGbFhWaGJLeEUwaTRTMUpr?oc=5"
+  },
+  {
+   "t": "GTA 6: Bret's Hunting Target Deck Locations (WIP)",
+   "s": "Push Square",
+   "u": "https://www.pushsquare.com",
+   "d": "2026-12-03T23:06:28+00:00",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ0FtSFpSNjRIV2xucUlVTUJfS3hxQ3BxQk82UUlETWY3Q3VFMkxTUHIyYW5qU1Y0cl8xTzJkZGFpLWwxWlRtaG12Qks1d3FuaUtvZEM1S19JbHhMdkUyZ3lxckhoNHFFNjF1VC1pVUZvLWFJRmhBdnU4QkFqdWtxZA?oc=5"
+  },
+  {
+   "t": "Best Dirt Bike in GTA 6 – Where to Find the Sandblasted Cliffhanger",
+   "s": "VICE",
+   "u": "https://www.vice.com",
+   "d": "2026-12-03T20:31:35+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9tMGcxdUZCaHc5azRIUTd0ZTNqdF95UGh1SEY3dTUzZVdXTWJJNVIxaHhiS3JEdjAyYjduMVN6U2tYUGZzSFQyd3pyd2owTmwzVHdlNWg2cUs2NXdQdWtuVGo2STJucjQ?oc=5"
+  },
+  {
+   "t": "GTA VI launch brings surge in game console repairs",
+   "s": "WCNC",
+   "u": "https://www.wcnc.com",
+   "d": "2026-12-04T01:51:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeTJQTGp1aWhibmJFV2xuSkJ4T0ZqZnFGQlduLU1HZWo5Nk5vcFA0Rkc0MG53NUtyZVpLemlrWVFJdVY3LVNDZVczdlNzSHdmS0JZN05VYTF0bUI2VmtuZm9xcGpBekNkMnFPYUpCbTM0dGZOWkhDc0pHSjlwZ01Xam1NdkdYczRTZFhmbmRjWVNkSHhvUk5Rdk44UE8yOGZvY2lMZkRsMVpSWGFubUhsSzQwaHktVVYwd3RCVTRocDM?oc=5"
+  },
+  {
+   "t": "GTA 6 Locks Players Out of Casinos, But That May Change in the Future",
+   "s": "IGN",
+   "u": "https://www.ign.com",
+   "d": "2026-12-03T22:44:34+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtb29Oa2N4Q3lQcGk2YXoxaG1ndUtyYUYzeE5Na2JUdF84dGl3WVpNcEdraVpFUVhNdENwbW5hTS00QWN4dmY2VnVFNm5QeUt0VFFoWXRtOXhKQS1IYjNwUkw0bVotLU42VnN2OTlKc2NVRXFtRXhUb0tn?oc=5"
+  },
+  {
+   "t": "Ram trucks are called 'Bison' in GTA 6. See other Detroit clones",
+   "s": "Sun Herald",
+   "u": "https://www.sunherald.com",
+   "d": "2026-12-03T16:15:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0ycmlxYWdLemhBVmYybmxBeERPTC1PMEdGd19SVVQxNFBvMEt0YlV5THc4ck9paTR1blNoZjJRNmEtM2VudE9WcWQ1M0FSUDdvc2xvVlZ1TXBHTHRCMGg3SW1NSWs?oc=5"
+  },
+  {
+   "t": "GTA VI Becomes 2026’s Best-Selling Physical Game And Here’s The Impact",
+   "s": "RockstarINTEL",
+   "u": "https://rockstarintel.com",
+   "d": "2026-12-03T21:05:41+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT0ZGNFd3ZTFqSHdFLURlTWM4OGY4Nm1lYkJKak1VMWlGRkRDd0ZrY2FLRno5ZU5lSEJFb1ZZOWx3ZFo0anNYQU5OdkxULVlYSFNRZldqZmV5bldYbnoyNy13aHlfaDlNa1EtQ01vZjBLUVJ2OUwwczdRcFVCVHA3anRVZEt6ZmNpQkVlOU9DVldsa3IyNGxJMW1BYw?oc=5"
+  },
+  {
+   "t": "GTA 6's evolution was the result of Rockstar's frustration with GTA 5's limitations",
+   "s": "TweakTown",
+   "u": "https://www.tweaktown.com",
+   "d": "2026-12-03T19:31:10+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdDd2dGdFa241WEROaDhQYmZ1YUl3ZFcwVzF2d2I3bXJ6bEVEdm1aS1JWdnlHRzl2elJ4bE5wX20wdFNQUGlnYzVDZnlBM2NENkVUaTU1YjROV1ZUUXE4bzdfOTdYNzhzeTZRNHBTRTJXbjVxeHJxWDFySDN2M1RHLUplNUktdW91U0IzdThhdk5mVldtbDkxVVZoR0FLUU9WN1N6SUduVExsWDZ0d2lWcE90U28zQ0dSZ3lpTERzYTdnbEVuUlhRbw?oc=5"
+  },
+  {
+   "t": "GTA VI generates millions, one Maine business cashing in",
+   "s": "newscentermaine.com",
+   "u": "https://www.newscentermaine.com",
+   "d": "2026-12-03T23:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQSjhiTHc3UnJDR19hOElrcUZlUnM5bkhIdTBqWWxzRmNick14RVpFZUZtbTlOUkdieFJyTkxDSVJmOU9KaDZQN2VMSWpfTjkwalg1dkZpNy0zVnJLdk1zZ3FRUVg1Uk56VWNJVE1ORzg2M2duNENLTmtCVGtZVXJWVUZSRzhhNWVDY09TRHNqWFpjVm05RlVaQ1Vhb3BJaVR4UGQ0LUwxVV8tX3U5VFh3V3ZnR1k4N25Qb2JHMnZWYVhkN1lKX094ek54VzZaT0ZqdnJQZEJYb1c4MUZYVEltazNtajhxcDNUbzJkdEdyWW01NjFXZWc?oc=5"
+  },
+  {
+   "t": "I Suffered Through GTA 6′ s Tenebrae Lux Secret Ending For You: Here’s How To Unlock It",
+   "s": "Kotaku",
+   "u": "https://kotaku.com",
+   "d": "2026-12-03T19:30:29+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVVFLamlyMEk1aUVvU2xjdkRuRTRsVy03Mktxd2htUzAwdEFoY0lPVFBBM3VRR0dpaldoVThLY2czeE9Ueml5TExqTkJzZ1NyMlNDVExCTWU0aHBiMUJDdmhrSmtNRHFzeTFncFlta0VxQlN5cjVNOUs1ZW9IV2laMEhYZ3F2NlNsQ3NnLXhHekw5OUJYaGFKZndQbW83UEZLczk3dkVyeGpGR2FxRUtRYmNRNA?oc=5"
+  },
+  {
+   "t": "How to rob ATMs in GTA 6",
+   "s": "Polygon.com",
+   "u": "https://www.polygon.com",
+   "d": "2026-12-03T22:40:30+00:00",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYTTcyU0VWTF9MOVJsZjNVVGI2TEF0dE9ZQ1h1dnBmN2p3dlVROGtOQ0NxN0Zha3RLR0JTUWdYTmJ6Y3ZkSjdLU0ZsSWhlM3VxRWFJaGI0TmNXQmxNQkFhcDhlZTNUQnNVQVdCdUlRUE4?oc=5"
+  },
+  {
+   "t": "Justice Shares Two More ‘GTA VI’ Score Tracks",
+   "s": "SPIN Magazine",
+   "u": "https://www.spinmagazine.com",
+   "d": "2026-12-03T16:55:40+00:00",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5waWZCU2ZYUDBJZllaRXZ6Q2VLa1NhRC12eUc5LVhQZG9leERuN2c4X0lxZmtIdmpiVE1LMjVjQ2pHZmxRQ0lneFM0blNNUTJtaDZaZGhTazNqOHZyajJ6N0lteTJCOWozX1o5bnl0WEk?oc=5"
+  },
+  {
+   "t": "All 5 Chapters In GTA 6, Ranked",
+   "s": "SVG",
+   "u": "https://www.svg.com",
+   "d": "2026-12-03T23:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCOUg5WFp3cm1yRnV4MFZUYnR5Y3ltQ3RlRHlfREhzVjBfeks2NXBJcllaa3htRTJpNHFyS09DN2UwX3JMcGJCS29vdUpOcXg3VjZEZE9HVzc3R3Q0T3hN?oc=5"
+  },
+  {
+   "t": "Seven Ways to Extend Your PS5 Controller's Battery Life While Playing 'GTA 6'",
+   "s": "Lifehacker",
+   "u": "https://lifehacker.com",
+   "d": "2026-12-03T15:30:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYmhTODY2R3VlcUstZmhoQWRPQ2RncnFfWG8zUk9JRjdSTm9fNE5BM1BZTmtfckxiMWM3Zld4d0tPMDlWWHJVc09sUHJrMEhoOU03NUVfOXRJMTBOLXJUNjFXZ0lYM21MYjBvY2tmeU11NDZrYm5lWGNhMzJlRWh1UFdpeFR4al9YeTdQXzFzQnlVVXlJR0dsY1lVYU5Ed2Rsc0E?oc=5"
+  },
+  {
+   "t": "Our Favorite Queer Makeovers of Jason and Lucia in Grand Theft Auto 6",
+   "s": "Them",
+   "u": "https://www.them.us",
+   "d": "2026-12-03T19:46:51+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DZllkeDhsNmVJc2FCejJWcW1WaFg4MkhuZVFXcVplRVQtSC02emJlUFIxZ2c2RzZJbkpvQXduT3MwRTVqZjRqdk1BZTVuNnJYYkppNC1n?oc=5"
+  },
+  {
+   "t": "One Of GTA 6′ s Best (And Creepiest) Side Quests Is Easy To Miss",
+   "s": "Kotaku",
+   "u": "https://kotaku.com",
+   "d": "2026-12-03T18:00:28+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSXFzdUJtWkd1RGNNSFdRQ1BqNFJKTnZsNE1QMHVOSXN1YTUxSEFhR09weGhwT0szNVR6ZDFZcUM0RFRmaXpxVnllMGlNWmRwMk1fZGVQenJ5TkF1R09VODhmNlRTYUhCLVF1VjIwLTVLSDhhcF9TbVlXZDg3LWZoNTBWcENGNk43d0Z4LTIzNTE0TUlH?oc=5"
+  },
+  {
+   "t": "No, you're not too old to play GTA 6 - don't let anybody try to tell you otherwise",
+   "s": "Indy100",
+   "u": "https://www.indy100.com",
+   "d": "2026-12-03T12:07:12+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNcy1jSVRCZXFHQzVaMGtBaHoyT1l1TnhRQnhDMUN5U1lxSWxmYzQ0dkw5R09NSDg0eUhFMzhlMEpkZXBnbTNRZ1VDUHp0WVVDN0ZzRi1aTzJfLWhSbXFJYw?oc=5"
+  },
+  {
+   "t": "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC",
+   "s": "PC Gamer",
+   "u": "https://www.pcgamer.com",
+   "d": "2026-12-03T23:18:34+00:00",
+   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOM3RXUHVOVHN4dWRMTWpMWkhjYUJEMUNPcU1veDFiS0w3SHU5NXRJMWhSYTV4c2dYQU5sakI4Ml95WmItYk1uU0lhU24wZDRYU2YybmZUYkJiUU5DN0lqazY4RW5mSFhaOTl0ZHJ0LUtQc2VhU0tIaUsyNG1Ma0JURG9MS3lxQm5lTlRjSHNUSFpYS2RTaXYyaURiTnVtVzVxb3lCYktibEFNVWtleV9LTjY5TmZXQWtVTnZlNnVwNC1ISDJYaWRzLVhqU0lzOHlTUHRfdjdSb3B2VUVIVUJvX05mTHZGODROSUJhcVNuNzhLbnd3RGJNdWxaSDRsb1pOc3JoOC1QcklpcWo4YlJIWXg1MVJINFRNVFB2U2l5Rk1VVDVzUy00?oc=5"
+  },
+  {
+   "t": "GTA 6: How to Steal Any Exotic Car With the Key Cloner",
+   "s": "HotCars",
+   "u": "https://www.hotcars.com",
+   "d": "2026-12-03T20:16:15+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Jd2tVUlNBMEh3RmZ0ekZyam5PTlUwY2ZVMFY4UDZoMjN6UHlrVWV2SW13dGdLVXA2V1RIR3VKOXY5VDljX3NEQjYtcENjU0lXemVyMU9BNUxFdnJITUE?oc=5"
+  },
+  {
+   "t": "Why Some GTA 6 Players Are Getting Bored After 100 Hours",
+   "s": "IMDb",
+   "u": "https://www.imdb.com",
+   "d": "2026-12-03T23:03:27+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xQ2FvVFhETzVkWVIwNndsdUlqTDBTaXR3VE9DQ3RZSDJVLXBuZUJhTno5eWpxUVF4UUFnc1M3bS1VazRwRWZuR0lucF93OWIweDdCZmx4MEFWSXdRSy1GZmVoRXBXZGc?oc=5"
+  },
+  {
+   "t": "Take-Two's own takedown notices all but confirm GTA VI is coming to PC",
+   "s": "Notebookcheck",
+   "u": "https://www.notebookcheck.net",
+   "d": "2026-12-04T01:29:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEhsb2Jycm5iRUNyWlJBTEVLUEowallhUTJMdnJDM19uczl2NTBMd0VOWktUSUJudTh4cXN3UGtITjRDZUZmU3BXX2ZwUWlfbGZnQWlrc2N0dTA2NDhMMGhiUjlXSEdsRWctOXJtN1RjMG5JYl9hTzhqM1FTSTlPRnhwZVpLRGVyZGJWZ0ZqRmd4RDVpOUpEajkwVE1aMUI3SVlwVUhZakFlNXV0cDhnYnVtVnR3dw?oc=5"
+  },
+  {
+   "t": "GTA VI became the best-selling physical game of 2026 in the United States",
+   "s": "WN Hub",
+   "u": "https://wnhub.io",
+   "d": "2026-12-03T22:20:17+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvU0kwTTdZVk5GZE9QekJJbDFzSmthem00X1hVZ1AwLUxWZlBvTVFVbWtDb2VpLWdlZ05fQTZhUmJSaVVsT3pfZDJ6ZmF1MXM?oc=5"
+  },
+  {
+   "t": "‘GTA 6’ Cut ‘Call of Duty’ and ‘Cyberpunk’ Players in Half",
+   "s": "Forbes",
+   "u": "https://www.forbes.com",
+   "d": "2026-12-03T22:16:22+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOV0JVV0Rta0xkZGI1elNSeUdDUW96OWpQZy1IX2U0RlFzMFR5MmZidHh5dHdqMkJQS2hRNGdLZTllRXY5bHQ0cmo5c1YwWk0tMENWWnZmSE9wS2pQVk5jMFVZVGpUYlJZb0JULXVSRVlnU3RtUUZDeGxIamczYzNhMzRjMUFINkh1TjZPcVY3VEJ0V0l3NWk3U3NCSXhxaVJTS3kzaHo3RVJ2NmVEdVZSWnNTYnA3Sm1CMVlMSWl3QWRaQ3VmbHgyNHZ3NWp2ZW5tWncxeW1n?oc=5"
+  },
+  {
+   "t": "How To Recover Jason’s Chapter 1 Car Later In GTA 6",
+   "s": "GameSpot",
+   "u": "https://www.gamespot.com",
+   "d": "2026-12-03T19:06:56+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTG9lVXNTbWY3WUZLOFUzZHlENFplak1HY2VHMmZ2NUhEVlZpb3N5N1FKOUF0eU1pUnh0Q0Zlb3VycEkxYWtERFNFU05ocFdNOGRISmUwbk1tTVVyTVlmc2lNWFRiallicGM1Uk9SbGNjTHZJZUpRY2NhalY4VExzOW42T3V4c0hsdVVMSkNB?oc=5"
+  },
+  {
+   "t": "How to Get Arthur Morgan’s Hat in GTA 6",
+   "s": "PlayDayOne",
+   "u": "https://playday.one",
+   "d": "2026-12-04T01:04:35+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ubmdId1FjQjhXX1VzOG45Q3NtRXczekYtS3REbDdwT3lZTGxsbGM2SXNFd1RyWTJJTEtHMXZvVmMzczN5bmx3SF80ZHNmZFhRX21rbWNLS2ZXcS1abjVCYlVwb1R4ZF95SzJHYkZhblFmeDZQMFB2dHJ3?oc=5"
+  },
+  {
+   "t": "PSG's Luis Enrique Claims He Beat GTA 6 'A Week Ago' In Response to Question Over Players' Gaming",
+   "s": "Bleacher Report",
+   "u": "https://bleacherreport.com",
+   "d": "2026-12-03T18:33:53+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOME5rUXQwQnZXc2ZBSkREUFJrUmxQRWNNc3kzRWV1dzd4Mk1Kd2piZElXOUxJZ3hhem9tUDlVOGg1dDJud1VTS1FuNklVeWZjVEFReUhYVjZ6X3ZxbkRnY0pmVTc0RXFncVdtN2RlQ3hqcE1VTWFPSkxCa1N6dno2ZkdoWU5zc0c0a2VZc0NiMFNfTDlVZ2JQdjB1Vnp3Ty1FYVBJTEVaTHMtOU1BSmZxVENaN1lTY21zV0dMNTI5THNqMXlZcUd4Tzd3?oc=5"
+  },
+  {
+   "t": "GTA VI design documents join collections of France's national library",
+   "s": "Euronews.com",
+   "u": "https://www.euronews.com",
+   "d": "2026-12-03T17:15:41+00:00",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcElxQ3NrRHhid21xTVh2QjdnR3VJeExXeWt3YWI4QmJLdFIxQzZyWXV2cnVGSWNoNnNodmxTcnQ5QVlxdDlUZjlUbXdVM0ZJME5MRXJSR0wxU1huV0pxY3g3LVBwUFdaZmFHbjB0TXhURE1abUNTNFdkd2s4cHViWTlSOTRSZ2lCRVQ2a0NySGprUUNGSC1qTUhfQXhUMGxyeDJmMXYxUQ?oc=5"
+  },
+  {
+   "t": "HOW IT FELT, LISTENING TO THE GTA 6 CONTROVERSY! - YouTube",
+   "s": "Howl.Link",
+   "u": "https://t.co",
+   "d": "2026-12-03T22:21:07+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBNTU5KV0hWYlRrT0Z0MzhkSlJFQ1V0NTZaX0dtTnhHTFlSVnBva0YxTFpGRFI5NGxwSmh3?oc=5"
+  },
+  {
+   "t": "GTA 6 Satan Fight Easter Egg Location and Quest Guide",
+   "s": "Mobalytics",
+   "u": "https://mobalytics.gg",
+   "d": "2026-12-04T00:36:43+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdzJMOVJNVkpjTE9YbnVfdk9hUHBZU1FnSEdTZ25PaHIyaUQwOXVpR2RWN1FzUTFXVE8tQkMwNWFob0tLR0Y3Z2tFdmtUWGNiWWFBbm9seVMxczhNR29uU1BsdllZT2NXWFJpUDNaVU9ROVMyYm9kVGdDaE1wV1pqV3NscE9BUQ?oc=5"
+  },
+  {
+   "t": "Esports Roundup: BLAST Announces Ticketing and Data Partnership; GTA 6 Records Historic Launch",
+   "s": "Sports Travel Magazine",
+   "u": "https://www.sportstravelmagazine.com",
+   "d": "2026-12-03T23:22:12+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMndPZmFyS01VNzVEQ1lXd09CR3djVS1jMDhtcGZsdjFMZlVTZ2ZmVUpKb0p1d2pFd3pFRFVCVUJWbGFkMmNWMTIxVERTLVRHbzVDMFVlNk9WeUJtVWZxX2xqbXJMUjE5ZHBYZjEtaDMxVm8yVS13Rlp2ZEVvbU9DUDl0ZHFtVEY5MnhmZ3ctbU1KTzRpcU4ycHo5Tmd2VW5UTmkyNWtQZXdYTjdkT19jZ0RpSUQ4WGdDd285ZUFBYmthZ1BtN2U0aGl3SnVBNTFMZVNrU3dhZnRBdw?oc=5"
+  },
+  {
+   "t": "VIctory Falls in Take-Two's Latest DMCA Wave Against GTA 6 PC Ports, Total Nears 14,000",
+   "s": "TechPowerUp",
+   "u": "https://www.techpowerup.com",
+   "d": "2026-12-03T23:58:29+00:00",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSVVaVzE0VkFla2RnM1MtSVotcUxUeVpFM2hkX3FReFJDbE80SlFyZjZLYkV1ZzZJMDU4d0l0eWgyQVRoSVFCck1hVkxQY2c0QTZoeVN6cWRkOG4xMFdlZl9mZGFMQWtrRUxvTEMzZ0I0dURseUJpNGZVV1JST1NoZHhQUG1NWFZSYWtSTXFEcklzV0J0c2hocFZ6MFR5eVkyenpfZDJmUzBfRUg0bjA0Ym5RZDN3ei05MUcwUdIBwgFBVV95cUxNbmNsQkZ2RkpjZ1BuZFRVU3AzSW05Z3JYcmZ3UEtIczZKYTVSM18zNE8zenVTYktQdGVVazU2U1NadkR0Z3FpRHlrRWstR1pBakRZb2RRbTNPdFVhTTVLWVhBb3dKT2x0dEpENzNkODFYVzlNbFE1bFpXY0xUZzg4Y3paVUhUeURBYlJHRTBHeHJGbG9Wa0lsLXlyWXJpYkQ3MmpzeEZCUlUyWlFveU9oNGVha1lmYzlJV0R0T0ZWWUVhZw?oc=5"
+  },
+  {
+   "t": "Circana says GTA 6 took over 40% of all playtime on US PS5 and worldwide Xbox Series in the week ending 21 November",
+   "s": "Make Tech Easier",
+   "u": "https://maketecheasier.com",
+   "d": "2026-12-04T00:52:42+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6T0pMTTJ4NnlkejJiUVdhNUhRYkx0bWlvUmY2N0t3c09lcl9Qb296RVpiRlV3bW43MFVRTU9Id0F3WlNTMDVYTG8xX01zWTAzbGNSclV0T1MwSTc5bTV2alBha3Uyd0VjcHc?oc=5"
+  },
+  {
+   "t": "Rockstar Finally Starts Selling GTA 6's Official Physical Map for Just $0.99",
+   "s": "IMDb",
+   "u": "https://www.imdb.com",
+   "d": "2026-12-03T23:03:26+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1EM21jcFBGWVkxN0NnM04wc25FSlJFWVExOU5MdWNFNk1lNmVxX0lUWW5ldE5fZjlKa3cxd3pDQ2hrRVpPenBOX2p3VlVIRHpnVWFkQTNYczFxZ3NTVFMxNGlCajdLdXc?oc=5"
+  },
+  {
+   "t": "GTA 6 Insider Leaks New Dlc Expansion",
+   "s": "IMDb",
+   "u": "https://www.imdb.com",
+   "d": "2026-12-03T23:03:27+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aMkhuVmpwQndNQUZoX2RQSWpvNGwzek1hWUFMVUFNNDVacXhyU3R3V3BHUDBGMlBxZVJtcDd4XzRFdnBCY1VhMUJRUWl4YnRaX1BiV1JWR2Zwd0hDQ1pqb3h6ajdfSnM?oc=5"
+  },
+  {
+   "t": "GTA 6’s Motorcycles Have One Terrifyingly Realistic Feature That Riders Will Recognize",
+   "s": "GameSpot",
+   "u": "https://www.gamespot.com",
+   "d": "2026-12-03T17:28:56+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWUNEQXRjbFJ0RmRpZE0xWFBkRVREV1pSNVRzVFdTc3dlQUpNLUJTWlpDWjlpelFaZ2NMME9xZHFXcmMwSXdHYVRGV0l0a19OVElkOXVYaHRvY2xPUGpkeGRVWHlNbEJjWkF5RTI3WHpJMnphWWRId2ZFR0hQTFRiQndxSW1xcTNDS0R2NUlhWHh1SmYybkxmWHVKZ09RUG1TOTFveWZKY1FBNVVQZWlpYmVjbUJnU3J6ZDR3?oc=5"
+  },
+  {
+   "t": "Can you save Yago in GTA 6?",
+   "s": "Polygon.com",
+   "u": "https://www.polygon.com",
+   "d": "2026-12-03T17:37:36+00:00",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1VXV6R0pzSWQyQzJMRlBGbEdZUm95WExGb2dabkx3dnRBd29ZdkJBSkpYdk1uTWo3Tm9zYUhaOWNMYV9jajhUZ3k4Vmh1MVhOdVowSlNKMXVOSTM0VFN6eU1LLVhrMzdZV29SWWxQdjJGWXc?oc=5"
+  },
+  {
+   "t": "Kotaku says GTA 6's mountain town Grayson looks like Bat Cave, North Carolina, where the church survived Hurricane Helene in 2024",
+   "s": "Make Tech Easier",
+   "u": "https://maketecheasier.com",
+   "d": "2026-12-04T00:52:45+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZQmdQRUR4NVI5ck9mZFZwN3AyQkF2SlBhaDhUSnJ0eExXRDBsLTZWYUdIdFM1N2poeWlrUU9TX3BZbmRSUTlmX1lEb1FzVi1tNnVIanl3MHlzQkdfZzQw?oc=5"
+  },
+  {
+   "t": "GTA VI’s Chapter 2 Is a Masterpiece of Its Own",
+   "s": "The Punished Backlog",
+   "u": "https://punishedbacklog.com",
+   "d": "2026-12-03T14:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN1lRQWR6cjZ2LWpuMUFJak9QMFVsU1RNNGdWVmNMc3hiSG5HUVBnenBHQzB4d1N3TTc3bktKTTd3eFlTdXdZYVlTZGhnRnFpVVJ3VGxlYjVYMENwaUJzUXF2U2JTT1VmSGYwQ2hoZ0JOSkZwSk05MVZSYmUxa0xpNGtRVzJlbnfSAYcBQVVfeXFMTTdZUUFkenI2di1qbjFBSWpPUDBVbFNUTTRnVlZjTHN4YkhuR1FQZ3pwR0MweHdTd003N25LSk03d3hZU3V3WWFZU2RoZ0ZxaVVSd1RsZWI1WDBDcGlCc1FxdlNiU09VZkhmMENoaGdCTkpGcEpNOTFWUmJlMWtMaTRrUVcyZW53?oc=5"
+  },
+  {
+   "t": "Steal These Acting Tips From the Cast of ‘GTA VI’",
+   "s": "Backstage",
+   "u": "https://www.backstage.com",
+   "d": "2026-12-03T20:18:54+00:00",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zbjZ2RTMzcE9zclpoSXFuTWNzY00yQUxleWl1Sm4xc3hBSTZLbWotYk9pRFBPMGw1ZHVaWEp4dng5MFg5LVBVWVVmMmVaSDdfdEQyYlZWLWNvM0dVaUJWVmloSkQwdllpY2J1bWhsZVlWR3NoUi0xVTVXREt3Rk0?oc=5"
+  },
+  {
+   "t": "GTA 6: Topless Lucia Glitch Has Finally Been Fixed",
+   "s": "IMDb",
+   "u": "https://www.imdb.com",
+   "d": "2026-12-03T23:03:27+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uZU1xNm45Zmo0dHNuSW8wTzRwM09ldkRLcUhtb2owZG15aFBHc0k0LTVhbGFvVHV3MlQyZVZiaDAzaC1TQXNqREFQdlQwQThBWHRSNUFicHhydno4ZzJGaXViU3BERkk?oc=5"
+  },
+  {
+   "t": "Ocelot Jugular GTA 6 Location – Where to Find One of the Best Cars in the Game",
+   "s": "VICE",
+   "u": "https://www.vice.com",
+   "d": "2026-12-03T16:38:35+00:00",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84bkRGMDBYcmdVVHk3NFp5cW1oN2NNM0Z4Z2ExS2hUSkxnYUx0TEZFUHFVUEhRU0owVzRlMTJuSnUxTktPX2hLSzZVbVVwUFlOVmQ4b0ZjVUVSOEFrSG5TWHpZY25WMFNKWDBfTlBISQ?oc=5"
+  },
+  {
+   "t": "GTA 6: Chapter 3 Laptop Password Solution | Unlock a Free Sports Car (Missable!)",
+   "s": "IGN",
+   "u": "https://www.ign.com",
+   "d": "2026-12-03T23:14:01+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQkxkRm5mblBRbHN2YXlrOG5DNEZlX0Y5d0J3M2NzQUQxV2U1U0pQWkZVOU9LdUg3bVlTTlhNSFlsQzJmU3hoYjdxOW8wV3RRaG9PTndjcDFOOU9BU2ZBYk9ycWwzcFdzY0todFBSRjlQb0J0OXNCaXd0bFUwbENTTjhFbU5oaU5NVm0tQll0dndTWFBOQXZqczdvUXo0bFg3R3pN?oc=5"
+  },
+  {
+   "t": "Luis Enrique reveals he has 'already finished' GTA VI",
+   "s": "ESPN",
+   "u": "https://www.espn.co.uk",
+   "d": "2026-12-03T20:26:58+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcFZVRGxBejgyNHpmNzYxcEhSTHQxS0lwSENuS25BbEl2VVB6Ml9uSUx2bDlrV0dCYkhWRUhER3p6a1hEcTdJRVU2WE1OazlQM3NtaHB3bW1ZNjEzbXBTRlUtVUZYYzhuNldqS1pIYjFaS0p5QVpiTTZEWFJPWkEtVngtT2U5RURXZFJMWnVySEtLUU9tQmc0?oc=5"
+  },
+  {
+   "t": "GTA 6 release renews conversation about gaming disorder and signs parents can watch for",
+   "s": "WJAR",
+   "u": "https://turnto10.com",
+   "d": "2026-12-03T21:54:33+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOV3ZOb0xGVlBpUTAxWk5lRkw3TmZlbmR5LUtLSU9JQmxlSDRITHpKZkxUZzRMblRhS2VxdkNQWFRkS0Q3dXFjTGdNRDB4bDdWWWEyUmN3RkYxVzk1bW04WnlYeW5CTF96SWxxS25ybmdtdHdWVTVQV3JGNHZGd0pheklVbklTT2NFbjhlb294Smp2Zjk0SU9XT09xTW92YTdaYmVxaEZNOHFtSk9WZ3AyY19ZZk1UODJIM0hST2dUYmdUTUpSQmtYU0ZkLUVLMGE0dXRPR0Z5YnRCenVNcFF6OUtOOXBiUS1YTDVr?oc=5"
+  },
+  {
+   "t": "GTA 6’s Single Best Mission Is a Ridiculous Ode to the Greatest Fast and Furious Movie",
+   "s": "Polygon.com",
+   "u": "https://www.polygon.com",
+   "d": "2026-12-03T18:27:55+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9hTXNUU0xxbUpWX1JPMDZsRjIxRDZnNFRrclRld0I5d2xZY256bTZqSnJUZUU4RFNkYmxQZExoTUFoQjJOVllWd1BZZFJhRHZsV2RQRG1UeC1QVEZpNVdNSTBnYw?oc=5"
+  },
+  {
+   "t": "Sensor Tower: People playing games other than GTA 6 dropped 38% on PlayStation and 25% on Xbox 11 days following launch",
+   "s": "GamesIndustry.biz",
+   "u": "https://www.gamesindustry.biz",
+   "d": "2026-12-03T13:05:30+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMkZmRzI2TFh1bVRyNjZ5MjBBVkloYUpILWtWTUIxRXlaT1dlUHpyVldYYkIxVGp2QXJvZ1ZXcXVJMkRhaXpaeXNEOTFDWXFvV09jNERiNk5QZG5QcG5CY3FPYU1vcU5QRXRmY0U5c2dLV0Y5SGlONFZ4eEloWlIyZU9tN3FYcWNFdlpJVGFyZUQ4QTd0SWM1UWZFWFJnVmdIcFBpZl9WSTZqZWgwRUFwY2UtUmNoZmMzeGx4WElOQUp0VDdReXBkZk1kNUdYUzBPYWpmekY2T1FjOFo4Wnhj?oc=5"
+  },
+  {
+   "t": "GTA 6 Release Coincides With a 50% Drop in Crime Calls",
+   "s": "MP1st",
+   "u": "https://mp1st.com",
+   "d": "2026-12-03T18:37:52+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYjhMY1IweVQ0V1A3SlhJZEtXY2t2N3RibTBHT2lYRmNKa2Y3R0JFcURkc1FPYkVRbjhtUEVOWlIweF9NWjloaDJZcDZpNVBxMkhuaE5Ha1RKTmVjV0VkaVFTMWVsa2xfYlBkR2RQQ2NZUWVUYW9NYUhKNEVyQjBXWllR?oc=5"
+  },
+  {
+   "t": "How Many Kitty Litter Labs Are There in GTA 6? All 20 Locations",
+   "s": "VICE",
+   "u": "https://www.vice.com",
+   "d": "2026-12-03T17:21:57+00:00",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5MTVNbUVWZUxIeFdpRllMVE9kdC1EaVlnbVY4NVpHMmlBS1hZR2tBdFVpNmVvNHNGbEgyTmRKa0JFTUQyT0FVZm5aU0VqUkZyaXR4TEwyTGNIUUN0YU0zZXVUQXBhUm1BQ0JMV1dpVWJoUnM?oc=5"
+  },
+  {
+   "t": "GTA 6 Hot Rod Locations: Where To Find All 10 Across Leonida",
+   "s": "HotCars",
+   "u": "https://www.hotcars.com",
+   "d": "2026-12-03T21:01:15+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iVktQWnNPRFlMTGxiY2pCY1lMOHhOaTJ5Q1FJbFUydlh1TUoxd1d6V0g5TVpIYmJXVWFyaF9uUjJBWG1vTmtFaEIyLWxsRG8xR3IwMGZVREYxQmV4?oc=5"
+  },
+  {
+   "t": "GTA 6 nearly had a third protagonist, but Rockstar changed direction to focus on a love story",
+   "s": "Diario AS",
+   "u": "https://en.as.com",
+   "d": "2026-12-03T19:59:08+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOV9QclN5WFV5UWdId0NuUmRXVDhsbC01YWtMd2FGT01ZYXBuQmVjWkMwaFBjUXBCTW5ySW1rWFQ1TmM0SjRScHBCU2VZNDRIOXFjYXFtdF9uM182RV84ZE0tQjRJLVBWd0NBdHdWcUtCNmpTcUlhbUNJbXV5NjBGOWNKZ3UxNGR1OGxQY0VkV1NFd1VGenlRM2pyaGZCWGloT1YtUlJJSWlMQ2FlYWozbXVtRHMwa0VYbUhGTjhQWDBIOVJ1NldNZGlnVHA0YzBkenFoWdIB6AFBVV95cUxQcTlVejkwOVFEUXFOZko3M2lPcDd4LWs3b1NOSzJHVlp5M0ZhUWV2WF9RblRmQk1uNmZCcVlkSXd3eG4yVnZ1OXlXbXpwZ0NoQnZjSXdubGxqcXdLZ0w0SmVJRExWMFdKNDhzVkFZak9lVWRXVUVGcm1HMVBFTmhMS3NLZkZJeldyeTlnMUJVQVltQ3hEQnVTVGY1LVRuUHcyUTVISURxZmp3dFNNMDA2UVFHRTB1S3Flek9hamZQWG9RNkpleVUtV0FVWGs5R0xjbGZWOUJRc0lXbV9WeFFldDBXelBEU1BT?oc=5"
+  },
+  {
+   "t": "GTA 3's Most Iconic Car Returns in GTA 6 (and It’s a Trophy!)",
+   "s": "IGN Southeast Asia",
+   "u": "https://sea.ign.com",
+   "d": "2026-12-03T18:19:27+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdVpHQW9zM0hfd2RTWXRyWEVZbFhHMXBBalBOTFZ4T3FxNjNLcmlxMXczeWVYcWZsYndsc1VLWkZYLXFxRTRVYnY2OXFQUmN3R1oya0xwU1NkQ2x4SmZDUTJwVXZ0ajBIeGNrdEFMNmNfYjR5R0tUSm5WQm5FV2IwTl9jTUw3SmJKbmRxNWMxcDA5MElsMXNodmE1c2RkNjZjd3pjdVdSdWJvXzNZTHdjZGdZSWdPQW5s?oc=5"
+  },
+  {
+   "t": "Grizz Lose A Defensive Battle, Joey Chestnut Eats 35 Beignets, & GTA VI Review | Jessica Benson Show",
+   "s": "Grind City Media",
+   "u": "https://www.grindcitymedia.com",
+   "d": "2026-12-03T23:48:39+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZlFWQVlRV0pHQWZBUnd3enhERmNrNjRIMkVfUUU1bmhqb0l6V3pXc0J2bWtsTFRTMkdEeVlrTEVkQlJ5M0lsenNTdFBhUnJyamNwbUV5Y3pTZ2dZU09raWxWX1E0LXZJanJKd3UyY0hhdmZTb0hFbHQ0STJsZWVXQV9XOW1nVDZUR3FhMFVEMDNXQnRzenlxS1hEV3JjSDlKS3JwWFpnRWNhRzc2SE45aDJ4M3cwMldCZW9ybEhYcW50dmUzaUlKbE5PUmtZUVNYaWc?oc=5"
+  },
+  {
+   "t": "GTA 6: The fastest vehicles in Leonida and where to find them",
+   "s": "Red Bull",
+   "u": "https://www.redbull.com",
+   "d": "2026-12-03T16:36:49+00:00",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wT0VsQzgxRjBrM2NNQmRhUG1kQUJpcnZzdjdrbHFGd2kxZXlrT2xZYzE4bml6MlZZQkdURlpBaEcyUE9qc3FySzB5c2RqVzRzNnd2R3VBRlJkbHBDUTFTMW9CLUh1aEJfZ0NLcmdtWQ?oc=5"
+  },
+  {
+   "t": "Israel Adesanya isn't fawning over GTA 6 unlike many others",
+   "s": "MMA Sucka",
+   "u": "https://mmasucka.com",
+   "d": "2026-12-04T00:36:18+00:00",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMnhFSGl6WlQ5cU9EU3p3Um1VLUd0aU9qbVRCb0c1VW5EampuSldNTEJ3MWwxWDRmaF9uMWowaXNJRGVRUHFrN09WMVEtdHFwQURyeGlpalptTUFqdklJMjJ2Z0FWWjZSNTNfWTBHMDFFeDNNYkREVFBCbTFPOW1mZ3BhTDEtR1VLSEpXY1FybTRUQ3ZCaDRsaUxiUTJYUW8xM05Jb2FvWQ?oc=5"
+  },
+  {
+   "t": "GTA 6 Tops 2026 US Physical Sales Chart Even Though the Box Holds Only a Code",
+   "s": "eGamers.io",
+   "u": "https://egamers.io",
+   "d": "2026-12-03T20:45:09+00:00",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMUN4MEl3R0NMZDlETkE5VkpZNUhOdEJYekdtZE80Qjd2TWQ4dnU5QkgyRVR6UkZXZG85cXRMQUZPeDQtdk9xQkN1S0dQcUZOQnl4RG5CNWZmTi00UHlQN1ZSVC0tTVk0cUtpSmlaRTdLVE55TS1tNVloZXNoSnFkS043V2dZdmpxQmQ2TjhSbkN5WG5aVUNIbjk2MU03UQ?oc=5"
+  },
+  {
+   "t": "All makeup magazine locations for Lucia in GTA 6",
+   "s": "Polygon.com",
+   "u": "https://www.polygon.com",
+   "d": "2026-12-03T18:52:15+00:00",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1maGl6NFVYTklIcEgzTTRHeklva2RFLUl3OURPejhycmZkMFJ3MG9tMDdrNFIxMmZzSzU2dnZscnZ5RmVsa1NvN1lDa2hjSnJTN01PUFJNNjJZV0dvMjVaX2Q2NG5vYkRmNDBsQUdTRU10cXd3?oc=5"
+  },
+  {
+   "t": "GTA 6 Will Be Getting ‘Sideways Expansion’ Dlc Sooner Than You Think",
+   "s": "IMDb",
+   "u": "https://www.imdb.com",
+   "d": "2026-12-03T23:03:26+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jaUl4SjNwYi1IY216cWFNTndQS3gzNmVzNzk3TGhrZEZRT3R2VVVwVEtLSWFTMG1idi1zZTZqdkxYX3NjM3BVZjEwMEFEal9oVVAxQW9OaHFidWM4TXp0a3JDUWhLSVk?oc=5"
+  },
+  {
+   "t": "You Can Get Three Of The Best GTA 6 Guns At Once From This Alien Encounter",
+   "s": "GameSpot",
+   "u": "https://www.gamespot.com",
+   "d": "2026-12-03T19:05:19+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa3BNTUhNaDNDWlR3Ykc4dFdNMGJhUGVnT01jUGdNa0RiLWpjSmVpbW5Nc1Q1RTByUGZRLTV3dXI1X2Y2N1UtYndMY2VwVUVNa0gzTERRblNSS3FDdmJCUDBxSUN2aVNCdWJ3V2V1aDh3TXc5Sms2dHhaMmFwWkxLa0Ezb3lNZw?oc=5"
+  },
+  {
+   "t": "What Did Rockstar Games Pay to License Music in ‘GTA VI’?",
+   "s": "Digital Music News",
+   "u": "https://www.digitalmusicnews.com",
+   "d": "2026-12-03T20:29:26+00:00",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xbWJGc3RuY1JsSkMxWTMtRlVESU1Vck5RNFBqZG1FaE1lMm5IR1pCanVMaGVUWW5VdENnV2tacG1SZ0hlX2h3dkZ4UElNRmZOXzRKNE5hN2tmQWdSQWNBSko0RlNMZ2g0d2hDOUJwYWV5UWhBcU1sbTNPbFM?oc=5"
+  },
+  {
+   "t": "Sunrise RV Park safe code location in GTA 6",
+   "s": "Polygon.com",
+   "u": "https://www.polygon.com",
+   "d": "2026-12-03T19:50:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84VW02Wk1CYTFvSlhrSDhpdV9VbGp3VmE4TnZhUFMyN3FfZEQ5QXRiZ1JPVGVoUmQ2Wml0b0RHeDY0ZlY1QlFSOUoyTUdveWFzN0c4TkRHaUJXRlYwSWhyVEN0TXZfV0lhQXFPbHg3LURPWlk?oc=5"
+  },
+  {
+   "t": "The GTA 6 Physical Map Is Now Available From Rockstar Games",
+   "s": "Pure Xbox",
+   "u": "https://www.purexbox.com",
+   "d": "2026-12-03T17:08:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbWZXWW9oR0xFVkxSR0pVSWZ6VFRMYXd1RGtrYW0zMEJJRXcxTUk1S2wyTUFZcVlyUlQyVm5pVU1qSVRrTTVYNktnLVVZVlZUU2Z4akdKc3FSZ0JUSFZNSDEyaURVQllJOThwNnVjNkYxY21lZTFxYmJjb1doYm1PRWl0TXFzaXBlcnFGMVNocXROYnNacnBHWmgwVFNCQQ?oc=5"
+  },
+  {
+   "t": "'GTA 6' is giving Carly Rae Jepsen's 'Run Away With Me' a second life",
+   "s": "Mashable",
+   "u": "https://mashable.com",
+   "d": "2026-12-03T17:45:46+00:00",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTE1iamg3RDJFclNOTnRBSS0xZE4ydnoxcHduS2pEV2FjQmh3dm9WUUpZZ2JuSDFCR2ZuVXpzNjRsbWdfMVNHWk1BZ2ZoU2JqSVdyUG1oM1NON0FkTHdQNXJNcUs0Q19Fc1AzcGZLOWREOGxyVjQ2dXI3RGVVU2pqT0o3VQ?oc=5"
+  },
+  {
+   "t": "GTA 6 – Why We Keep Coming Back for More",
+   "s": "GamingBolt",
+   "u": "https://gamingbolt.com",
+   "d": "2026-12-03T20:06:21+00:00",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44VTdYb29vSXluampkQXhMUTUycGM2RTBzQkZDdHJkSWI5d1dPVk9HdGJKaXVPUEVEd3NBbGt5dkNsaDc4OU00TE53dWx4eFlQb2VjNllNZDZFQ3Z4Vnp6bHd1ckNHanNScVNESzh3?oc=5"
+  },
+  {
+   "t": "EXCLUSIVE: Barbershop appointments dropped as GTA VI took over, new data reveals",
+   "s": "Revolt TV",
+   "u": "https://www.revolt.tv",
+   "d": "2026-12-03T16:13:41+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOVJSOS1raVRJaTlIb29zbUdnZk5nWEl0RjJlaHcwdm8wOVhqZXBFcFJsRDB4MklRcHJDYktjNTJoLTdXdE9Bdk9YYWJzWXhWeDB6d2h0NS1LTDlNbFNlZnMxcWNVckNFMHRtWlUzTUhlQTBtS29QeXRIME5yTXZPaWp4SmE?oc=5"
+  },
+  {
+   "t": "Basketball Hoop Locations - GTA 6 Guide",
+   "s": "IGN",
+   "u": "https://www.ign.com",
+   "d": "2026-12-03T20:39:39+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXMzRCb2NqRVd4ZHptdmxtcVZHc2JCR1pYQ3BkX05IMi1TUXltWDh6dE16aW5MMUdaLTMtQUlRQllpQWQxWnlhX3lkN004bUFFTllIaGNXUU1KYS16b084SEtTRExLakhh?oc=5"
+  },
+  {
+   "t": "GTA VI Multiple Endings Spark Player Replay Frenzy",
+   "s": "X",
+   "u": "https://x.com",
+   "d": "2026-12-03T20:54:37+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBRLWtwQUxzZnYtYWdaN25XQkNBZU5kU3VYUGhDX3VHaHk0cFpJQXlNRFFUM1lTMmVia1dhOW16dFZEVWFVZGlrQXdGMjVlZ0NpeUZqYmduRQ?oc=5"
+  },
+  {
+   "t": "GTA 6's Cut Third Protagonist Is Real, and Fans Are Already Piecing Together the Clues",
+   "s": "Polygon.com",
+   "u": "https://www.polygon.com",
+   "d": "2026-12-03T18:06:53+00:00",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zQlJwRmFRSVVKOXlLM21wLVcwQ1NEMG9ZRzJwOEV1aTktRmtoMjBXLThDbkE1bHdoYkxhS1MtZzd2MzN4bnR2S0dDZnkwcXlxRnNPQWdERU9GMkF0amc2UDN2RGxlT21xNFRpRWdmMnA?oc=5"
+  },
+  {
+   "t": "GTA 6 Spin On This! Trophy Achievement GUIDE",
+   "s": "YouTube",
+   "u": "https://youtu.be",
+   "d": "2026-12-03T20:51:53+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFAzMVk4bVIxUDNENGl2OGI3emVJRWRiX2g5WWdCRVF6S201TDlTTzRXME1RbDRIY21UVDNzUVNPa0wtUQ?oc=5"
+  },
+  {
+   "t": "GTA 6 Sets a New Record No Other Video Game Has Ever Come Close To",
+   "s": "IMDb",
+   "u": "https://www.imdb.com",
+   "d": "2026-12-03T23:03:27+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41ekRkYkxSSkNObTdHaXl3b21HYTFFUnlpYktDVzhpSzFPRE15eFlfYzNZZVRkcGRwdnk3NTJZb2VIS29JMmlDb215SHJmSl9sSG5FdVljVUJzS2o4Nmh0VmstRWdqdDg?oc=5"
+  },
+  {
+   "t": "Northern Albino Raccoon GTA 6 Hunt Location",
+   "s": "YouTube",
+   "u": "https://youtu.be",
+   "d": "2026-12-03T19:00:10+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE44OHlXbmI5SFVVcGVwNGMwOXRrTks2WDR2MVVycWpZY09FT0VMQnRHOVpCQTlzR3dBSG9CM0hENGM5UQ?oc=5"
+  },
+  {
+   "t": "Where to find the Karin Contender in GTA 6",
+   "s": "Polygon.com",
+   "u": "https://www.polygon.com",
+   "d": "2026-12-03T16:56:18+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcnFCWm1RTVRPZThHcW9KQWNkN3dUdlBIUThxQXZlbzVLX0E5Y3RDYlZUWjB1akp3bFM4b1NwVEtwWlpmcGN5YWwybE50NERVOU52b0FQQlE4cy1EZ0F3WVpoLTlwR1YwcWt6TWZzcUFKUXZZQWpSUVVKU29fOTV4NjlrV04wcjVLcG4ycG1zcw?oc=5"
+  },
+  {
+   "t": "Physical GTA VI Paper Map Is Now Available From Rockstar As A Free Gift",
+   "s": "RockstarINTEL",
+   "u": "https://rockstarintel.com",
+   "d": "2026-12-03T18:07:03+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUUc1Xy1MN3NrRlZYMEhQM1o1SGt2SUw4Y21DeUFvaWJGdlJYVHhmUUZDOUxTTi1GY2dzSkkycUh4STk1eUM0bDRiTlR3cG51LW1rZFR3bmsxclFHMHp1SlpZRkIxVDJ3VV82RWJQTldCcUE3emZSUGtsdkR2eXJ0RWYtY2taZml2ckhReGxfSEJlSGlCVU9xaXF3?oc=5"
+  },
+  {
+   "t": "The first 'GTA 6' patch is live: 7 fixes address fan complaints",
+   "s": "Mashable",
+   "u": "https://mashable.com",
+   "d": "2026-12-03T07:50:02+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeTJtYkYtczdkLUlZRXBpUjNobEJHTUVKek9yQ3JRNDNTYzM3blpFbmlqckU1T29mcWhUVFFjUFU1VWtEbTVXOTR4OThnUHc0SHJEVEx0VkRnYVFSWjJPX2ZhdHlIc3QycDFrS21sRE5QbTBZbUxudWctbFd2TkNMc1k2cXF1bHhvYnc?oc=5"
+  },
+  {
+   "t": "GTA 6's mysterious research base hides $14,000 and a legendary weapon",
+   "s": "GAMINGbible",
+   "u": "https://www.gamingbible.com",
+   "d": "2026-12-03T11:30:07+00:00",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS0VqSkJaM1dfRzBIbEZRYXdKYm9ZMlIwemY4LThvQ0lJb3hIbk50T0VRamh1OXVnNWhiSDJfZW1vLXZIaHY1NXg0STYyWnl4NjUyNm9zcDBrZVZvUzRKMHNOUVBUa3h6UVBIVWhwb05BaDh1bERrTW13WWlTM2czOUVzZWlWcWcxZjRaUWZEbmpGQ0V2cnpPRG9Yal8tejJmZndZMXRyWlpFX0xpVzdOWg?oc=5"
+  },
+  {
+   "t": "Anti-union propaganda and a threat to bonuses from GTA 6 sales reportedly quashed Rockstar union efforts",
+   "s": "Massively Overpowered",
+   "u": "https://massivelyop.com",
+   "d": "2026-12-03T17:30:51+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOXpzeFRqdXBZZVd5S3lNTzdzYWFTa1FBcnRNS2FFMzF3VkJHZVNQRlVZT01WbGk2Y1VDck1hNllmZmp2ckxMY1dWb0I0QTRTUHFpTFVGRjREeEhvV3RnRGlHUG51aFJnNkx4ZUhyUlhfWUFUOXA4YWJXaTNBVlJnYlo2MlRJWFI0WlVaTE5zbjlLQjlnRzUtS0RUcVpfMW5PMjJzdWZDaGY3S3pKOXFzNjBadVNrc09HeWlRZF9mLTZ4bHNGWEUxWVhXTmRVYXJYX1NQZW5oWQ?oc=5"
+  },
+  {
+   "t": "All weapons in GTA 6",
+   "s": "Rock Paper Shotgun",
+   "u": "https://www.rockpapershotgun.com",
+   "d": "2026-12-03T14:42:40+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XSzRQWUIxanVta3pfNzQ1X1Y2eVAzVGF6aG5oVFprU2c4RFM1YkVBdnRFRThYcFg3ZERBU0N2aVcwcjFvd3BvbEJydklxVlRTZTNPYnhTeWJrUzJZMzhn?oc=5"
+  },
+  {
+   "t": "6 Video Games That Are Better Than GTA 6",
+   "s": "Collider",
+   "u": "https://collider.com",
+   "d": "2026-12-03T10:51:12+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFdzZiaEhyd01OVWE4R3Z0RXA1cHYwN09zUGxhTUdFWTF5S2tzOVNVSEVBM1lSR2ItUTE0Rk1pXzFLTndhbmJMWS1CMFdJNVFpTFZSNWpVNTBGUUNyM1hOZw?oc=5"
+  },
+  {
+   "t": "Rockstar's Rob Nelson told Slant Magazine the team first considered three GTA 6 protagonists before choosing two",
+   "s": "Make Tech Easier",
+   "u": "https://maketecheasier.com",
+   "d": "2026-12-04T00:52:44+00:00",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UdUpDNllWQkdwMjFpSW9uYmFLcjdDTkdzRFlNRWZsSHVMNFZJTFZtY21aMi02MkRsRkZtSEZEakJCZFZEV0FJVUxqVHlyN091UTFNQTE5dmZ4OFlmSTBFdjhRRUdNYWNNZHlnX0M2OWs?oc=5"
+  },
+  {
+   "t": "Whitetail Buck GTA 6 Hunt Location",
+   "s": "YouTube",
+   "u": "https://youtu.be",
+   "d": "2026-12-03T19:30:13+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE96VnRDU2FxZWZNUGZWZjJwYnhqZUVFNzJ0WlpWTVB1QXNlQmdVLURpejVVU3Ntdm5tVmtzNXVHNElvdw?oc=5"
+  },
+  {
+   "t": "GTA 6 Is Expanding – Just How Ambitious Is Rockstar’s Plan?",
+   "s": "GamingBolt",
+   "u": "https://gamingbolt.com",
+   "d": "2026-12-03T16:04:07+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcldHVGNYUUpJRVNzdWVXM0tSbHRRR1pITzBHbnBRR2lTOVM4SXJLRmJHYlhURGdXekpLZmRCalVOV0F0RkowekttV2JKNU83MGtLYnk4dU9NaFFOTXQxSHVkNnRmQUU0cEt2aDJybUJfRXN2Q3RadVdha1FuT2VmSGRuSEo?oc=5"
+  },
+  {
+   "t": "Slideshow: GTA 6 Pre-Launch Screenshots Showing Lucia's Tomás necklace",
+   "s": "IGN Southeast Asia",
+   "u": "https://sea.ign.com",
+   "d": "2026-12-03T18:35:55+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZGs5dzRKcXlpNG10V3lYWjZhYXR0ZllhNTBJT0h4SkdZUlNNdUZrZzlmR09yY0tJVzV1ZzM0Rm5oemlYcFYxazFyQW9BbTRmLWJJUFNOZWk2NE9Dc1JoYlRWUE5RMU5XSnNCN1YzNktzM3c4dDVuTUhLMTJvckluMzVHOER0WWlLcHd5bGJHSV9QcHpUdFJmNlNuU2gwS0U2SUFVUmpta1VhM2x2YlhZSlh5U192RXY5VXV2QWVVRU4?oc=5"
+  },
+  {
+   "t": "As GTA 6 continues to drive PS5 demand, Sony opens pre-orders for two refurbished models",
+   "s": "Notebookcheck",
+   "u": "https://www.notebookcheck.net",
+   "d": "2026-12-03T23:46:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcVJYOEhmUldsemhNYklJNzJwWENoaXlfSEJKcHd5NlN1YVd3ZkVPNkVqTndVQ3ZfbnF1MHowNUs4UmdNZm40RG5mTzdsbGFJZjVhd2RWMXZkTXg5T1d6bTE0cG54UUtnQVlKTUJPd1h4SUIwamdFNFF6MnE1YWxwN3RYQy1aQy0wQmxZb0ZYUUtfOVhkSThBMnpTQW1Fbm10OXBaa28zdDl6THNVWFdHV3NOekFZZGdWUFlEUEdmemFRQnNvem5pckwwcVU?oc=5"
+  },
+  {
+   "t": "GTA 6: Should You Stay Or Leave In \"Retest Freddie's Defenses\"?",
+   "s": "ScreenRant",
+   "u": "https://screenrant.com",
+   "d": "2026-12-04T00:27:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5kb3dEWFVEWjdkb3FtazRwLVhvNFBWVEVnR0VPWFR0c3YyamZRbGFKdWxKMlktUXJfRWZjNFpxVkFxRWNLaDdiODdjUk5fRkZJa3EwaG9WdGZrQmFlWFR3RmhBbkQyNDlDR2Y2Z2EzYUlRdVRWTlBtRXdNSlU?oc=5"
+  },
+  {
+   "t": "GTA 6 Xbox crashes and shutdowns explained: What Series X and S players should try",
+   "s": "GAMINGbible",
+   "u": "https://www.gamingbible.com",
+   "d": "2026-12-03T17:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUUVtd0YwVjYzbDlLclZhYXYxb1VnSDdiYWRBclhFOWd4SjJ1ZmNPdndjNC1qeUFHYWRPUHpoamZRYzR6Zlh3MDM4c0lVMENSR1lBTHBqWWpLVm9BcU11dWFrcTlTellDSVhtUVBGTm85el83UHgwVkdCYzgwTmV2Zm0tclNnSGxsOEVybnVLUkNDSWN2UzFpbi1R?oc=5"
+  },
+  {
+   "t": "GTA 6 is a creator-marketing juggernaut, but brand safety fears keep sponsors cautious",
+   "s": "Digiday",
+   "u": "https://digiday.com",
+   "d": "2026-12-03T05:03:18+00:00",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd2p3NTQxdnNaNElYT28xU051NzlfajJXdjE1R2xkUElnMVZoSlZ5Ti05U3h5QWkyRlpRMnNlVjRwVmdXRDhTVUpZeFpHTU90Q2JlS0I1ZGpDTl92VTlCMW5LZDRLM05QczNxTnJ5Y0Z3MGVRT1lWSF9qYk5CQ1BqQ2hnOGk4SjQ4VjAwSVJXdVJiYkpHanFiRUpSMlJXSVRMQnB2TkZKMFh1a0E0NEE4TnVn?oc=5"
+  }
+ ]
+}
